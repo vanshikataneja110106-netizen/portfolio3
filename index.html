@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanshika - Communication Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+    <style>
+:root{
+--bg-color:#ffffff;
+--text-color:#000000;
+--card-bg:#ffffff;
+--accent:#5B8DEF;
+}
+body.dark-mode .navbar{
+background-color:#161b22 !important;
+}
+
+body.dark-mode .nav-link{
+color:#e6edf3 !important;
+}
+
+body{
+background-color:var(--bg-color);
+color:var(--text-color);
+transition:0.3s ease;
+}
+
+.card{
+background-color:var(--card-bg);
+transition:0.3s ease;
+}
+
+/* DARK MODE VARIABLES */
+body.dark-mode{
+--bg-color:#0d1117;
+--text-color:#e6edf3;
+--card-bg:#161b22;
+}
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap');
+    
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .animate-bounce-slow {
+      animation: bounce-slow 2s infinite;
+    }
+  </style>
+</head>
+<script>
+const toggleBtn = document.getElementById("themeToggle");
+const body = document.body;
+
+// Load saved theme
+if(localStorage.getItem("theme") === "dark"){
+body.classList.add("dark-mode");
+toggleBtn.innerHTML = "☀️";
+}
+
+toggleBtn.addEventListener("click", () => {
+body.classList.toggle("dark-mode");
+
+if(body.classList.contains("dark-mode")){
+localStorage.setItem("theme","dark");
+toggleBtn.innerHTML = "☀️";
+}else{
+localStorage.setItem("theme","light");
+toggleBtn.innerHTML = "🌙";
+}
+});
+</script>
+<body class="bg-white text-slate-900">
+  <!-- Navbar -->
+   
+   <button id="themeToggle" class="btn btn-outline-dark ms-3">
+🌙
+</button>
+  <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 py-4">
+    <div class="container mx-auto px-6 flex justify-between items-center max-w-7xl">
+      <button onclick="window.scrollTo(0, 0)" class="font-bold text-xl tracking-tighter uppercase">Vanshika Taneja</button>
+      
+      <div class="hidden md:flex space-x-12">
+        <a href="#about" class="text-sm font-medium tracking-widest uppercase hover:text-blue-600 transition-colors">About</a>
+        <a href="#work" class="text-sm font-medium tracking-widest uppercase hover:text-blue-600 transition-colors">Work</a>
+        <a href="#process" class="text-sm font-medium tracking-widest uppercase hover:text-blue-600 transition-colors">Process</a>
+        <a href="#contact" class="text-sm font-medium tracking-widest uppercase hover:text-blue-600 transition-colors">Contact</a>
+      </div>
+
+      <button class="md:hidden text-slate-600">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center px-6 pt-32 pb-16 bg-gradient-to-br from-blue-50 via-white to-white">
+    <div class="container mx-auto text-center max-w-5xl">
+      <span class="inline-block px-4 py-1.5 mb-8 text-[10px] font-bold tracking-[0.3em] uppercase border border-blue-600 text-blue-600 rounded-full">
+        Available for Internships 2026
+      </span>
+      <h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-[0.9] mb-10">
+        Communication <br />
+        <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent italic">Designer</span>
+      </h1>
+      <p class="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto mb-12 leading-relaxed font-light">
+        Crafting minimalist visual systems and futuristic digital experiences that bridge intuition and precision.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+        <a href="#work" class="px-12 py-5 bg-slate-900 text-white rounded-full font-bold hover:bg-blue-600 hover:-translate-y-1 transition-all">
+          View Work →
+        </a>
+        <button class="px-12 py-5 border border-slate-200 rounded-full font-bold hover:bg-slate-50 transition-all">Resume</button>
+      </div>
+    </div>
+    <div class="absolute bottom-12 animate-bounce-slow text-slate-300 hover:text-blue-600 transition-colors cursor-pointer">
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-32 bg-slate-50">
+    <div class="container mx-auto px-6 max-w-7xl">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+        <div class="relative group">
+          <div class="aspect-[4/5] bg-slate-200 overflow-hidden rounded-3xl relative z-10">
+            <img src="images/ChatGPT Image Feb 6, 2026, 03_28_28 AM.png" alt="Vanshika" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" />
+          </div>
+          <div class="absolute -top-6 -left-6 w-32 h-32 border-t-2 border-l-2 border-blue-600 z-0"></div>
+          <div class="absolute -bottom-6 -right-6 w-32 h-32 border-b-2 border-r-2 border-blue-600 z-0"></div>
+        </div>
+        <div>
+          <h2 class="text-5xl md:text-6xl font-black tracking-tighter mb-10 leading-tight">Clarity through <br/>Intentional Design.</h2>
+          <p class="text-xl text-slate-600 mb-8 leading-relaxed font-light">
+            Currently a Communication Design student focusing on the intersection of typography, motion, and emerging tech. I believe design is about simplifying complexity.
+          </p>
+          <div class="grid grid-cols-2 gap-12 pt-12 border-t border-slate-200">
+            <div>
+              <h4 class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2">Education</h4>
+              <p class="font-medium text-slate-900">UnitedWorld Institute Of Design</p>
+              <p class="text-sm text-slate-500">B.Des Comm. Design, 2025</p>
+            </div>
+            <div>
+              <h4 class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2">Focus</h4>
+              <p class="font-medium text-slate-900">Brand Systems</p>
+              <p class="text-sm text-slate-500">Generative Media</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="py-32 bg-white">
+    <div class="container mx-auto px-6 max-w-7xl">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <!-- Design Disciplines -->
+        <div class="p-12 border border-slate-100 rounded-[2.5rem] hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-50/50 transition-all duration-500 group">
+          <div class="mb-8 p-5 inline-block bg-slate-50 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition-all duration-500">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.5a2 2 0 00-1 3.75A2 2 0 0015 13h-2.5a2 2 0 00-2 2v4a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-8">Design Disciplines</h3>
+          <ul class="space-y-4">
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Visual Communication
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Interaction Design
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Typography
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Information Architecture
+            </li>
+          </ul>
+        </div>
+
+        <!-- Software Tools -->
+        <div class="p-12 border border-slate-100 rounded-[2.5rem] hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-50/50 transition-all duration-500 group">
+          <div class="mb-8 p-5 inline-block bg-slate-50 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition-all duration-500">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-8">Software Tools</h3>
+          <ul class="space-y-4">
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Adobe Creative Cloud
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Figma
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Cinema 4D
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              After Effects
+            </li>
+          </ul>
+        </div>
+
+        <!-- Emerging Skills -->
+        <div class="p-12 border border-slate-100 rounded-[2.5rem] hover:border-blue-200 hover:shadow-2xl hover:shadow-blue-50/50 transition-all duration-500 group">
+          <div class="mb-8 p-5 inline-block bg-slate-50 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition-all duration-500">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2V3m-6 4h6m-6 6h6m-6 4h6"></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-8">Emerging Skills</h3>
+          <ul class="space-y-4">
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Generative AI
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Creative Coding
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              AR/VR Prototyping
+            </li>
+            <li class="text-slate-500 flex items-center text-sm">
+              <div class="w-1.5 h-1.5 bg-blue-500 rounded-full mr-4 opacity-30"></div>
+              Motion Graphics
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work" class="py-32 bg-white">
+    <div class="container mx-auto px-6 max-w-7xl">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+        <h2 class="text-6xl md:text-8xl font-black tracking-tighter">Selected <br/>Archive.</h2>
+        <p class="max-w-xs text-slate-400 text-sm leading-relaxed uppercase tracking-widest">
+          Exploring modern branding & experimental digital interfaces.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
+        <!-- Project 1 -->
+        <div class="group cursor-pointer">
+          <div class="relative overflow-hidden rounded-[2rem] mb-10 aspect-[16/11] bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800" alt="Neon Echoes" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-blue-900/0 group-hover:bg-blue-600/10 transition-all duration-500"></div>
+            <div class="absolute top-8 right-8 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 duration-500">
+              <div class="bg-white p-4 rounded-full shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 mb-6">
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Motion</span>
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Typography</span>
+          </div>
+          <h3 class="text-4xl font-bold mb-4 group-hover:text-blue-600 transition-colors">Neon Echoes</h3>
+          <p class="text-slate-500 leading-relaxed font-light">A deep dive into speculative typography and kinetic brand identities for 2050.</p>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="group cursor-pointer md:mt-32">
+          <div class="relative overflow-hidden rounded-[2rem] mb-10 aspect-[16/11] bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&q=80&w=800" alt="Synthetica" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-blue-900/0 group-hover:bg-blue-600/10 transition-all duration-500"></div>
+            <div class="absolute top-8 right-8 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 duration-500">
+              <div class="bg-white p-4 rounded-full shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 mb-6">
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Branding</span>
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Packaging</span>
+          </div>
+          <h3 class="text-4xl font-bold mb-4 group-hover:text-blue-600 transition-colors">Synthetica</h3>
+          <p class="text-slate-500 leading-relaxed font-light">Packaging design for a bio-engineered skincare line focused on minimalism.</p>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="group cursor-pointer">
+          <div class="relative overflow-hidden rounded-[2rem] mb-10 aspect-[16/11] bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=800" alt="Flux OS" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-blue-900/0 group-hover:bg-blue-600/10 transition-all duration-500"></div>
+            <div class="absolute top-8 right-8 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 duration-500">
+              <div class="bg-white p-4 rounded-full shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 mb-6">
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">UI/UX</span>
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">System Design</span>
+          </div>
+          <h3 class="text-4xl font-bold mb-4 group-hover:text-blue-600 transition-colors">Flux OS</h3>
+          <p class="text-slate-500 leading-relaxed font-light">Interface design for a decentralized operating system inspired by fluid dynamics.</p>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="group cursor-pointer md:mt-32">
+          <div class="relative overflow-hidden rounded-[2rem] mb-10 aspect-[16/11] bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=800" alt="Aether Archive" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-blue-900/0 group-hover:bg-blue-600/10 transition-all duration-500"></div>
+            <div class="absolute top-8 right-8 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0 duration-500">
+              <div class="bg-white p-4 rounded-full shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3 mb-6">
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Editorial</span>
+            <span class="text-[9px] font-bold uppercase tracking-[0.2em] px-4 py-1.5 bg-slate-50 rounded-full text-slate-400 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">Digital</span>
+          </div>
+          <h3 class="text-4xl font-bold mb-4 group-hover:text-blue-600 transition-colors">Aether Archive</h3>
+          <p class="text-slate-500 leading-relaxed font-light">An experimental digital publication exploring the intersection of data and art.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="process" class="py-32 bg-slate-900 text-white">
+    <div class="container mx-auto px-6 max-w-7xl">
+      <div class="mb-24">
+        <h2 class="text-5xl md:text-6xl font-black tracking-tighter mb-4 text-center">Design Workflow.</h2>
+        <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-16">
+        <!-- Step 1 -->
+        <div class="group relative">
+          <span class="text-9xl font-black text-white/[0.03] absolute -top-12 -left-4 select-none group-hover:text-blue-600/10 transition-colors">01</span>
+          <div class="relative pt-6">
+            <h3 class="text-2xl font-bold mb-4 flex items-center">
+              <span class="w-2 h-2 bg-blue-500 rounded-full mr-4"></span>
+              Audit
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">Historical context mapping and trend forecasting.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="group relative">
+          <span class="text-9xl font-black text-white/[0.03] absolute -top-12 -left-4 select-none group-hover:text-blue-600/10 transition-colors">02</span>
+          <div class="relative pt-6">
+            <h3 class="text-2xl font-bold mb-4 flex items-center">
+              <span class="w-2 h-2 bg-blue-500 rounded-full mr-4"></span>
+              Ideate
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">Narrative-driven concept development.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="group relative">
+          <span class="text-9xl font-black text-white/[0.03] absolute -top-12 -left-4 select-none group-hover:text-blue-600/10 transition-colors">03</span>
+          <div class="relative pt-6">
+            <h3 class="text-2xl font-bold mb-4 flex items-center">
+              <span class="w-2 h-2 bg-blue-500 rounded-full mr-4"></span>
+              Iterate
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">Rapid prototyping and stress-testing.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="group relative">
+          <span class="text-9xl font-black text-white/[0.03] absolute -top-12 -left-4 select-none group-hover:text-blue-600/10 transition-colors">04</span>
+          <div class="relative pt-6">
+            <h3 class="text-2xl font-bold mb-4 flex items-center">
+              <span class="w-2 h-2 bg-blue-500 rounded-full mr-4"></span>
+              Deliver
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed font-light">High-fidelity execution and polish.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-32 bg-white">
+    <div class="container mx-auto px-6 max-w-7xl">
+      <div class="max-w-6xl mx-auto border border-slate-100 rounded-[3.5rem] p-10 md:p-24 shadow-2xl shadow-slate-100">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+          <div>
+            <h2 class="text-6xl font-black tracking-tighter mb-10 leading-[1.1]">Let's build the <br/><span class="text-blue-600 italic">Future.</span></h2>
+            <div class="space-y-8">
+              <div class="flex items-center group">
+                <div class="w-14 h-14 rounded-2xl bg-slate-50 flex items-center justify-center mr-6 group-hover:bg-blue-600 transition-all duration-500 group-hover:text-white">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">Send a message</p>
+                  <a href="mailto:hello@alexdev.design" class="text-lg font-medium hover:text-blue-600 transition-colors">hello@vanstan.design</a>
+                </div>
+              </div>
+              <div class="flex items-center group">
+                <div class="w-14 h-14 rounded-2xl bg-slate-50 flex items-center justify-center mr-6 group-hover:bg-blue-600 transition-all duration-500 group-hover:text-white">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-1">Network</p>
+                  <a href="#" class="text-lg font-medium hover:text-blue-600 transition-colors">vanshika.design/linkedin</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="space-y-8" onsubmit="return false;">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="space-y-2">
+                <label class="text-[10px] font-bold uppercase tracking-widest text-slate-400 px-1">Name</label>
+                <input type="text" placeholder="John Doe" class="w-full px-8 py-5 bg-slate-50 border-none rounded-2xl focus:ring-2 focus:ring-blue-600 focus:bg-white transition-all outline-none" />
+              </div>
+              <div class="space-y-2">
+                <label class="text-[10px] font-bold uppercase tracking-widest text-slate-400 px-1">Email</label>
+                <input type="email" placeholder="john@company.com" class="w-full px-8 py-5 bg-slate-50 border-none rounded-2xl focus:ring-2 focus:ring-blue-600 focus:bg-white transition-all outline-none" />
+              </div>
+            </div>
+            <div class="space-y-2">
+              <label class="text-[10px] font-bold uppercase tracking-widest text-slate-400 px-1">Project Details</label>
+              <textarea rows="4" placeholder="Describe your vision..." class="w-full px-8 py-5 bg-slate-50 border-none rounded-2xl focus:ring-2 focus:ring-blue-600 focus:bg-white transition-all outline-none resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full py-6 bg-blue-600 text-white rounded-[1.5rem] font-bold hover:bg-slate-900 transition-all shadow-xl shadow-blue-100 group">
+              Initiate Transmission
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-16 bg-white border-t border-slate-50">
+    <div class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-12">
+      <div class="text-center md:text-left">
+        <h4 class="font-bold text-2xl tracking-tighter uppercase mb-2">Vanstan</h4>
+        <p class="text-slate-400 text-xs font-light tracking-widest uppercase">&copy; 2026 Minimal Futuristic System.</p>
+      </div>
+      <div class="flex space-x-10">
+        <a href="#" class="text-slate-400 hover:text-blue-600 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
+          </svg>
+        </a>
+        <a href="#" class="text-slate-400 hover:text-blue-600 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+          </svg>
+        </a>
+        <a href="#" class="text-slate-400 hover:text-blue-600 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.057-1.645.069-4.849.069-3.204 0-3.584-.012-4.849-.069-3.259-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073z"></path>
+            <path d="M5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"></path>
+          </svg>
+        </a>
+      </div>
+      <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-400 hover:text-blue-600 transition-colors">
+        Back to Top
+      </button>
+    </div>
+  </footer>
+
+
+  
+</body>
+</html>
